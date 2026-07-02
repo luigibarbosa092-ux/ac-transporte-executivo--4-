@@ -1,0 +1,7 @@
+{
+  "buildCommand": "npm ci --loglevel=error && npm run build",
+  "outputDirectory": "dist",
+  "env": {
+    "NPM_LEGACY_PEER_DEPS": "true"
+  }
+}
